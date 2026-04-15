@@ -64,7 +64,7 @@ export default function Footer() {
 
         <div className="border-t border-white/10 mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-gray-500 text-sm">© {new Date().getFullYear()} HL Codeworks. All rights reserved.</p>
-          <p className="text-gray-500 text-sm">Built with ❤️ by Harish & Latha</p>
+          <p className="text-gray-500 text-sm">Built with ❤️ by Harish </p>
         </div>
       </div>
     </footer>

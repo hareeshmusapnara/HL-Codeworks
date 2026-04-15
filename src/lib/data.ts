@@ -7,7 +7,7 @@ export const founders = [
     emoji: "👨‍💻",
   },
   {
-    name: "K Latha",
+    name: "Latha",
     role: "Co-Founder & Full Stack Developer",
     bio: "Full stack developer with a keen eye for design and user experience. Specializes in building responsive, accessible, and performant web applications from concept to deployment.",
     skills: ["React", "Next.js", "Tailwind CSS", "Node.js", "SQLite", "PostgreSQL"],
